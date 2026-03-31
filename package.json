@@ -1,0 +1,6 @@
+{
+  "name": "phase2-study-server",
+  "version": "0.1.0",
+  "scripts": { "start": "node study_server.js" },
+  "dependencies": { "express": "^4.18.0" }
+}

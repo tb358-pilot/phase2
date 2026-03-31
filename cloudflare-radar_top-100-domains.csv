@@ -1,0 +1,101 @@
+rank,domain,categories
+1,google.com,Search Engines
+2,googleapis.com,Information Technology;Content Servers
+3,gstatic.com,Content Servers
+4,cloudflare.com,Technology
+5,apple.com,Information Technology;Technology
+6,microsoft.com,Information Technology;Business
+7,facebook.com,Social Networks
+8,amazonaws.com,Technology
+9,googlevideo.com,Search Engines;Video Streaming
+10,chatgpt.com,Artificial Intelligence;Chat
+11,fbcdn.net,Social Networks
+12,youtube.com,Video Streaming
+13,instagram.com,Social Networks
+14,whatsapp.net,Instant Messengers;Internet Phone & VOIP
+15,amazon.com,Ecommerce
+16,doubleclick.net,Advertisements
+17,akadns.net,Content Servers
+18,bing.com,Search Engines
+19,netflix.com,Movies;Video Streaming
+20,apple-dns.net,Content Servers
+21,googleusercontent.com,Content Servers
+22,googlesyndication.com,Search Engines;Advertisements
+23,ntp.org,Technology;Government/Legal
+24,live.com,Technology;Webmail
+25,icloud.com,File Sharing;Content Servers
+26,cloudflare-dns.com,Content Servers
+27,akamai.net,Content Servers
+28,tiktokcdn.com,Content Servers;Social Networks
+29,aaplimg.com,Information Technology;Content Servers;Technology
+30,cloudfront.net,Content Servers;Science;Technology
+31,tiktokv.com,Social Networks;Video Streaming
+32,gvt2.com,Content Servers
+33,ytimg.com,Content Servers
+34,yahoo.com,News & Media
+35,akamaiedge.net,Content Servers
+36,office.com,Business
+37,ui.com,Technology
+38,spotify.com,Audio Streaming
+39,cdninstagram.com,Content Servers
+40,fastly.net,Information Security;Information Technology;Technology
+41,samsung.com,Home & Garden;Technology
+42,criteo.com,Business
+43,dns.google,Information Technology
+44,msn.com,News & Media
+45,googleadservices.com,Advertisements
+46,one.one,Information Technology
+47,sentry.io,Business
+48,baidu.com,Search Engines
+49,wikipedia.org,Education;Reference
+50,google-analytics.com,Business;Technology
+51,msftncsi.com,Content Servers
+52,app-measurement.com,APIs
+53,whatsapp.com,Instant Messengers;Internet Phone & VOIP
+54,googletagmanager.com,Content Servers
+55,gvt1.com,Content Servers
+56,azure.com,Technology
+57,trafficmanager.net,Information Technology;Content Servers
+58,app-analytics-services.com,Content Servers
+59,appsflyersdk.com,Content Servers;APIs
+60,3gppnetwork.org,Content Servers
+61,steamserver.net,Gaming;Content Servers
+62,applovin.com,Business;Technology
+63,snapchat.com,Photography;Social Networks
+64,amazon-adsystem.com,Advertisements
+65,windows.com,Information Technology
+66,roblox.com,Gaming;Safe for Kids
+67,windows.net,Technology
+68,unity3d.com,Gaming;Technology
+69,cloud.microsoft,Information Technology;Business
+70,linkedin.com,Professional Networking
+71,office.net,Content Servers
+72,ggpht.com,Content Servers
+73,amazon.dev,Content Servers
+74,microsoftonline.com,Technology
+75,msftconnecttest.com,Content Servers
+76,skype.com,Instant Messengers;Internet Phone & VOIP
+77,a2z.com,Content Servers
+78,digicert.com,Information Security
+79,taboola.com,Business;Advertisements
+80,xiaomi.com,Technology
+81,oxylabs.io,Business;Technology
+82,avast.com,Technology
+83,tiktokcdn-us.com,Content Servers
+84,rubiconproject.com,Business;Technology
+85,windowsupdate.com,Information Technology;Business
+86,sharepoint.com,File Sharing;Technology
+87,0xrpc.io,Economy & Finance;Technology
+88,vungle.com,Business;Technology
+89,merkle.io,Personal Finance;Business
+90,cdn-apple.com,Content Servers
+91,doubleverify.com,Business;Technology
+92,adtrafficquality.google,Search Engines
+93,fastly-edge.com,Information Technology;Content Servers
+94,adsafeprotected.com,Advertisements
+95,pubmatic.com,Business;Technology
+96,gmail.com,Webmail
+97,adsrvr.org,Advertisements
+98,qq.com,News & Media
+99,adnxs.com,Content Servers
+100,aws.dev,Content Servers
