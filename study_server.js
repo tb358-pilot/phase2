@@ -260,7 +260,7 @@ function generateSchedule() {
 }
 
 const STUDY_DAYS = 7;
-const CONDITIONS = [1, 1.5, 2, 2.5, 3, 3.5, 4];
+const CONDITIONS = [10, 10.5, 10, 10.5, 10, 10, 10];
 
 const DB_FILE = path.join(DATA_DIR, 'participants.json');
 
